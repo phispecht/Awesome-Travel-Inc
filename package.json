@@ -1,0 +1,31 @@
+{
+  "name": "awesome-travel-inc",
+  "version": "1.0.0",
+  "description": "This is an online travel platform that sells holidays to consumers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phispecht/Awesome-Travel-Inc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/phispecht/Awesome-Travel-Inc/issues"
+  },
+  "homepage": "https://github.com/phispecht/Awesome-Travel-Inc#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-openid-connect": "^2.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

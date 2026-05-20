@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="profile-page">
+      <section class="profile-card">
+        {{profileImage}}
+        <h1>{{name}}</h1>
+        <p><strong>Email:</strong> {{email}}</p>
+        <h2>Content of the ID Token</h2>
+        <pre>{{token}}</pre>
+        <nav>
+          <a class="button light" href="/">← Back to Home</a>
+          <a class="button ghost" href="/logout">Log out</a>
+        </nav>
+      </section>
+    </main>
+  </body>
+</html>
