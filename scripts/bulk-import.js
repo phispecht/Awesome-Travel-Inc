@@ -56,8 +56,8 @@ function prepareUsersForImport() {
     const passwordHash = bcrypt.hashSync(password, 10);
 
     return {
-      email: email,
-      email_verified: email_verified,
+      email,
+      email_verified,
       custom_password_hash: {
         algorithm: "bcrypt",
         hash: {
@@ -77,7 +77,6 @@ async function bulkImportUsers() {
   try {
     const token = await getManagementApiToken();
     const importFilePath = prepareUsersForImport();
-
     const form = new FormData();
 
     form.append("users", fs.createReadStream(importFilePath));
