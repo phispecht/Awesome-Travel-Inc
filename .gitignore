@@ -141,3 +141,7 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# users
+scripts/users.sample.json
+scripts/users.auth0-import.json
