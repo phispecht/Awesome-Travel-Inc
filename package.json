@@ -21,9 +21,12 @@
   },
   "homepage": "https://github.com/phispecht/Awesome-Travel-Inc#readme",
   "dependencies": {
+    "axios": "^1.16.1",
+    "bcryptjs": "^3.0.3",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "express-openid-connect": "^2.20.2"
+    "express-openid-connect": "^2.20.2",
+    "form-data": "^4.0.5"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
