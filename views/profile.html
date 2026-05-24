@@ -4,16 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{{title}}</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <main class="profile-page">
       <section class="profile-card">
         {{profileImage}}
-        <h1>{{name}}</h1>
+        <h1>Hello {{name}}</h1>
         <p><strong>Email:</strong> {{email}}</p>
         <h2>Content of the ID Token</h2>
-        <pre>{{token}}</pre>
+        <pre class="token-layout">{{token}}</pre>
         <nav>
           <a class="button light" href="/">← Back to Home</a>
           <a class="button ghost" href="/logout">Log out</a>
